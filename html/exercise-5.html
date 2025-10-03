@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercise 5</title>
+    <script>
+      function oldFunction() {
+        return function () {
+          alert("This is an original function.");
+        };
+      }
+
+      let myFunction = oldFunction();
+      myFunction();
+    </script>
+  </head>
+  <body>
+    <h2>Exercise 5</h2>
+    <p>Alert displays "This is an original function."</p>
+  </body>
+</html>
